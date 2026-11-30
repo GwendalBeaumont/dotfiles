@@ -62,5 +62,6 @@ cask "vlc"
 cask "zotero"
 
 ## MAS apps
+mas "TickTick", id: 966085870
 mas "WhatsApp", id: 310633997
 mas "Xcode", id: 497799835
